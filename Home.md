@@ -1,1 +1,11 @@
-Welcome to the groupware wiki!
+## グループウェアとは？
+みんなで使えるWebアプリケーションです。
+
+## 機能
+- 掲示板
+- 稟議
+- メンバー確認
+
+## 環境
+- python3.0/Django 3.0
+- MySQL
