@@ -24,6 +24,6 @@
 - ブログ
 
 ## 主要開発メンバー
-- 最上土川
-- syun560
-- cordx56（Docker, サーバまわり）
+- [最上土川](https://github.com/MogamiTsuchikawa)
+- [syun560](https://github.com/syun560)
+- [cordx56](https://github.com/cordx56)（Docker, サーバまわり）
