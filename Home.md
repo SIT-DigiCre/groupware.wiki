@@ -14,7 +14,7 @@
 
 #### バックエンド
 - 言語/フレームワーク - Python3.0/Django 3.0.3
-- DB - MariaDB
+- DB - MariaDB 10.04
 
 ## 機能
 - 掲示板
