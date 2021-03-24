@@ -13,7 +13,7 @@
 - Bootstrap 4.31 (CDN)
 
 #### バックエンド
-- 言語/フレームワーク - Python3.0/Django 3.0.3
+- 言語/フレームワーク - Python3.8/Django 3.0.3
 - DB - MariaDB 10.04
 
 ## 機能
